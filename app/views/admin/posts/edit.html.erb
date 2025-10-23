@@ -1,23 +1,34 @@
 <h1>✏️ Редактировать пост</h1>
 
-<%= form_with model: [:admin, @post] do |form| %>
-  <div class="field">
-    <%= form.label :title, "Заголовок" %>
-    <%= form.text_field :title, required: true %>
-  </div>
+<div class="admin-topbar-light">
+  <div class="admin-logo-light">BOMBED Admin</div>
+  <nav class="admin-nav-light">
+    <%= link_to "Посты", admin_posts_path, class: "admin-link-light" %>
+    <%= link_to "Новый пост", new_admin_post_path, class: "admin-link-light" %>
+  </nav>
+</div>
 
-  <div class="field">
-    <%= form.label :body, "Содержание" %>
-    <%= form.text_area :body, rows: 10, required: true %>
-  </div>
+<div class="admin-panel-light">
+  <h1>Редактировать пост</h1>
 
-  <div class="field">
-    <%= form.label :category_id, "Категория" %>
-    <%= form.collection_select :category_id, Category.all, :id, :name %>
-  </div>
+  <%= form_with model: [:admin, @post] do |form| %>
+    <div class="field-light">
+      <%= form.label :title, "Заголовок" %>
+      <%= form.text_field :title, required: true %>
+    </div>
 
-  <div class="actions">
-    <%= form.submit "Обновить пост", class: "btn" %>
-    <%= link_to "Отмена", admin_posts_path, class: "btn-cancel" %>
-  </div>
-<% end %>
+    <div class="field-light">
+      <%= form.label :body, "Текст поста" %>
+      <%= form.text_area :body, rows: 8, required: true %>
+    </div>
+
+    <div class="field-light">
+      <%= form.label :category_id, "Категория" %>
+      <%= form.collection_select :category_id, Category.all, :id, :name %>
+    </div>
+
+    <div class="actions-light">
+      <%= form.submit "Обновить", class: "btn-primary-light" %>
+    </div>
+  <% end %>
+</div>
