@@ -4,79 +4,93 @@
   <%= csrf_meta_tags %>
   <%= csp_meta_tag %>
 
-  <!-- Основные стили приложения -->
-  <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
+  <!-- ===== Стили ===== -->
+<% if controller_name == "pages" && action_name == "about" %>
+  <%= stylesheet_link_tag "about/globals", "data-turbo-track": "reload" %>
+  <%= stylesheet_link_tag "about/styleguide", "data-turbo-track": "reload" %>
+  <%= stylesheet_link_tag "about/desktop-1440-all-breakpoints", "data-turbo-track": "reload" %>
+  <%= stylesheet_link_tag "about", "data-turbo-track": "reload" %>
+<% end %>
 
-  <!-- Дополнительные стили для конкретных страниц -->
-  <%= yield :head %>
+
+
+  <!-- Основные стили приложения (всегда в конце, чтобы футер не ломался) -->
+  <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
 
   <!-- JS -->
   <%= javascript_importmap_tags %>
 </head>
 
-
-
-  <body>
+<body class="<%= "#{controller_name}-#{action_name}" %>">
   <nav class="main-nav">
-  <div class="nav-container">
-    <div class="left-group">
-      <%= link_to root_path, class: "logo-link" do %>
-        <%= image_tag "bombed_logo.svg", alt: "BOMBED", class: "logo-img" %>
-      <% end %>
-      <ul class="nav-links left-links">
-        <li><%= link_to "о проекте", about_path, data: { turbo: false } %></li>
-        <li><%= link_to "категории", categories_path %></li>
+    <div class="nav-container">
+      <div class="left-group">
+        <%= link_to root_path, class: "logo-link" do %>
+          <%= image_tag "bombed_logo.svg", alt: "BOMBED", class: "logo-img" %>
+        <% end %>
+        <ul class="nav-links left-links">
+          <li><%= link_to "о проекте", about_path, data: { turbo: false } %></li>
+          <li><%= link_to "категории", categories_path %></li>
+        </ul>
+      </div>
+
+      <ul class="nav-links right-links">
+        <li><%= link_to "все посты", posts_path %></li>
+        <li><%= link_to "личный кабинет", "#" %></li>
       </ul>
     </div>
+  </nav>
 
-    <ul class="nav-links right-links">
-      <li><%= link_to "все посты", posts_path %></li>
-      <li><%= link_to "личный кабинет", "#" %></li>
-    </ul>
-  </div>
-</nav>
-
-
-
-
+  <!-- ===== Контент ===== -->
+  <% if controller_name == "pages" && action_name == "about" %>
+    <%= yield %>
+  <% else %>
     <main>
       <%= yield %>
     </main>
+  <% end %>
 
-<footer>
-  <div class="footer-container">
-    <!-- Левая колонка -->
-    <div class="footer-column footer-left">
-      <%= image_tag "LOGOwhite.svg", alt: "BOMBED", class: "footer-logo-img" %>
+  <!-- ===== Flash Notice (всплывающее “Спасибо!”) ===== -->
+  <% if notice.present? %>
+    <div class="flash-notice"><%= notice %></div>
+  <% end %>
 
-      <div class="team-block">
-        <p class="footer-title">команда</p>
-        <p>вероника юдинцева</p>
-        <p>евгения старовойтова</p>
-        <p>федор ноздрин</p>
-        <p>захар день</p>
+  <!-- ===== ФУТЕР ===== -->
+  <footer>
+    <div class="footer-container">
+      <!-- Левая колонка -->
+      <div class="footer-column footer-left">
+        <%= image_tag "LOGOwhite.svg", alt: "BOMBED", class: "footer-logo-img" %>
+
+        <div class="team-block">
+          <p class="footer-title">команда</p>
+          <p>вероника юдинцева</p>
+          <p>евгения старовойтова</p>
+          <p>федор ноздрин</p>
+          <p>захар день</p>
+        </div>
+      </div>
+
+      <!-- Средняя колонка -->
+      <div class="footer-column">
+        <p class="footer-title"><%= link_to "о проекте", about_path, data: { turbo: false } %></p>
+        <p><%= link_to "категории", categories_path %></p>
+        <p><%= link_to "все посты", posts_path %></p>
+      </div>
+
+      <!-- Правая колонка -->
+      <div class="footer-column contacts">
+        <p class="footer-title">контакты</p>
+        <div class="socials">
+          <a href="https://vk.com" target="_blank" rel="noreferrer">
+            <%= image_tag "vk.svg", alt: "VK" %>
+          </a>
+          <a href="https://t.me" target="_blank" rel="noreferrer">
+            <%= image_tag "telegram.svg", alt: "Telegram" %>
+          </a>
+        </div>
+        <p class="footer-note">это медиа о провалах и опыте</p>
       </div>
     </div>
-
-    <!-- Средняя колонка -->
-    <div class="footer-column">
-      <p class="footer-title"><%= link_to "о проекте", about_path, data: { turbo: false } %></p>
-      <p><%= link_to "категории", categories_path %></p>
-      <p><%= link_to "все посты", posts_path %></p>
-    </div>
-
-    <!-- Правая колонка -->
-    <div class="footer-column contacts">
-      <p class="footer-title">контакты</p>
-      <div class="socials">
-        <a href="https://vk.com" target="_blank" rel="noreferrer">
-          <%= image_tag "vk.svg", alt: "VK" %>
-        </a>
-        <a href="https://t.me" target="_blank" rel="noreferrer">
-          <%= image_tag "telegram.svg", alt: "Telegram" %>
-        </a>
-      </div>
-      <p class="footer-note">это медиа о провалах и опыте</p>
-    </div>
-  </div>
-</footer>
+  </footer>
+</body>
