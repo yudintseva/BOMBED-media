@@ -9,11 +9,20 @@ Rails.application.routes.draw do
   resources :categories, only: [:index, :show]
   resources :posts, only: [:index, :show]
 
-  # 💌 Добавляем маршрут для формы подписки
-  resources :subscriptions, only: [:create]
+  # 💌 Форма подписки
+  resources :subscriptions, only: [:create, :index]
+
+
+
+  # Splash
+  get "/splash", to: "pages#splash"
 
   # Админка
   namespace :admin do
-    resources :posts  # ← полный CRUD
-  end
+  resources :posts
+  root to: "posts#index"   
 end
+
+end
+
+

@@ -1,0 +1,639 @@
+.about-mobile {
+  background-color: #f5f5f5;
+  overflow: hidden;
+  width: 100%;
+  min-width: 375px;
+  min-height: 4684px;
+  position: relative;
+}
+
+.about-mobile .first-screen {
+  position: absolute;
+  top: 73px;
+  left: 26px;
+  width: 328px;
+  height: 448px;
+}
+
+.about-mobile .group {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 328px;
+  height: 166px;
+}
+
+.about-mobile .mobile {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 324px;
+  font-family: 'SF Pro Display-Bold', Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 77.7px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-mobile .h-mobile {
+  position: absolute;
+  top: calc(50% - 9px);
+  left: 0;
+  width: 244px;
+  font-family: 'SF Pro Display-Bold', Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 77.7px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.about-mobile .text-wrapper {
+  position: absolute;
+  top: 376px;
+  left: 193px;
+  width: 131px;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  text-align: right;
+  letter-spacing: 0;
+  line-height: normal;
+  color: #000000;
+  font-size: 25px;
+}
+
+.about-mobile .blewit {
+  position: absolute;
+  top: 395px;
+  left: 0;
+  width: 115px;
+  height: 53px;
+}
+
+.about-mobile .vector {
+  position: absolute;
+  top: -3px;
+  left: -2px;
+  width: 116px;
+  height: 60px;
+}
+
+.about-mobile .div {
+  position: absolute;
+  top: 7px;
+  left: 10px;
+  font-family: 'SF Pro Display-Medium', Helvetica;
+  font-weight: 500;
+  letter-spacing: -0.28px;
+  line-height: 37.5px;
+  white-space: nowrap;
+  color: #000000;
+  font-size: 25px;
+}
+
+.about-mobile .mobile-2 {
+  position: absolute;
+  top: 166px;
+  left: 0;
+  width: 171px;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: normal;
+  color: #000000;
+  font-size: 25px;
+}
+
+.about-mobile .second-screen {
+  position: absolute;
+  top: 578px;
+  left: 26px;
+  width: 324px;
+  height: 627px;
+}
+
+.about-mobile .group-2 {
+  display: flex;
+  flex-direction: column;
+  width: 324px;
+  height: 564px;
+  align-items: flex-start;
+  gap: 48.37px;
+  position: absolute;
+  top: 63px;
+  left: 0;
+}
+
+.about-mobile .rectangle {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 348px;
+  object-fit: cover;
+}
+
+.about-mobile .p {
+  position: relative;
+  align-self: stretch;
+  height: 168px;
+  margin-bottom: -0.14px;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-mobile .bombed-green {
+  position: absolute;
+  width: 100%;
+  height: 26%;
+  top: 0;
+  left: 0;
+}
+
+.about-mobile .thrird-screen {
+  position: absolute;
+  top: 1262px;
+  left: 24px;
+  width: 325px;
+  height: 626px;
+  display: flex;
+  background-image: url('media-mobile-1.png');
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.about-mobile .textabout {
+  display: flex;
+  margin-top: 35px;
+  width: 325px;
+  height: 464px;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 44px;
+}
+
+.about-mobile .text-media {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.about-mobile .mobile-3 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: 'SF Pro Display-Bold', Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 25px;
+  letter-spacing: 0;
+  line-height: 37.5px;
+}
+
+.about-mobile .mobile-4 {
+  position: relative;
+  align-self: stretch;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-mobile .fourth-screen {
+  position: absolute;
+  top: calc(50% - 424px);
+  left: calc(50% - 162px);
+  width: 330px;
+  height: 890px;
+}
+
+.about-mobile .mobile-5 {
+  position: absolute;
+  top: calc(50% - 445px);
+  left: calc(50% - 165px);
+  width: 276px;
+  font-family: 'SF Pro Display-Bold', Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 77.7px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-mobile .mobile-6 {
+  position: absolute;
+  top: 274px;
+  left: 0;
+  width: 324px;
+  font-family: 'SF Pro Display-Bold', Helvetica;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: normal;
+  color: #000000;
+  font-size: 25px;
+}
+
+.about-mobile .img {
+  position: absolute;
+  top: 90px;
+  left: 160px;
+  width: 71px;
+  height: 156px;
+}
+
+.about-mobile .vector-mob {
+  position: absolute;
+  top: 775px;
+  left: 158px;
+  width: 5px;
+  height: 118px;
+}
+
+.about-mobile .vector-mob-2 {
+  position: absolute;
+  top: 514px;
+  left: 158px;
+  width: 5px;
+  height: 118px;
+}
+
+.about-mobile .mobile-7 {
+  position: absolute;
+  top: 662px;
+  left: calc(50% - 165px);
+  width: 323px;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-mobile .fifth-screen {
+  position: absolute;
+  top: 2841px;
+  left: 25px;
+  width: 327px;
+  height: 887px;
+  display: flex;
+  flex-direction: column;
+}
+
+.about-mobile .frame {
+  display: flex;
+  width: 325px;
+  height: 93px;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.about-mobile .mobile-8 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: 'SF Pro Display-Bold', Helvetica;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: normal;
+  color: #000000;
+  font-size: 25px;
+}
+
+.about-mobile .mobile-9 {
+  position: relative;
+  align-self: stretch;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-mobile .vector-mob-3 {
+  margin-left: 158.3px;
+  margin-top: 12.8px;
+  width: 5.33px;
+  height: 118.33px;
+}
+
+.about-mobile .frame-2 {
+  display: flex;
+  width: 325px;
+  height: 93px;
+  position: relative;
+  margin-top: 29.8px;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.about-mobile .vector-mob-4 {
+  margin-left: 159.3px;
+  margin-top: 29.8px;
+  width: 5.33px;
+  height: 118.33px;
+}
+
+.about-mobile .frame-3 {
+  display: flex;
+  width: 325px;
+  height: 114px;
+  position: relative;
+  margin-top: 5.6px;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.about-mobile .line {
+  margin-left: 151px;
+  width: 21px;
+  height: 123px;
+  position: relative;
+  margin-top: 32.2px;
+}
+
+.about-mobile .vector-mob-5 {
+  position: absolute;
+  top: -3px;
+  left: 7px;
+  width: 5px;
+  height: 118px;
+}
+
+.about-mobile .ellipse {
+  position: absolute;
+  top: 102px;
+  left: 0;
+  width: 21px;
+  height: 21px;
+  background-color: #1bd1c2;
+  border-radius: 10.5px;
+}
+
+.about-mobile .mobile-10 {
+  width: 325px;
+  height: 84px;
+  margin-top: 32.8px;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-mobile .sixth-screen {
+  position: absolute;
+  top: 3831px;
+  left: calc(50% - 188px);
+  width: 375px;
+  height: 859px;
+}
+
+.about-mobile .grid-mob {
+  position: absolute;
+  top: -3px;
+  left: calc(50% - 188px);
+  width: 375px;
+  height: 585px;
+}
+
+.about-mobile .frame-4 {
+  display: flex;
+  flex-direction: column;
+  width: 340px;
+  align-items: flex-start;
+  position: absolute;
+  top: 48px;
+  left: 28px;
+}
+
+.about-mobile .mobile-11 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: 'SF Pro Display-Bold', Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 46px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-mobile .desktop {
+  position: relative;
+  width: fit-content;
+  transform: rotate(6.67deg);
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 48.1px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.about-mobile .vector-2 {
+  position: absolute;
+  top: 107px;
+  left: 22px;
+  width: 212px;
+  height: 79px;
+}
+
+.about-mobile .frame-5 {
+  display: flex;
+  flex-direction: column;
+  width: 325px;
+  align-items: flex-start;
+  gap: 13px;
+  position: absolute;
+  top: 248px;
+  left: 28px;
+}
+
+.about-mobile .mobile-12 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-mobile .form {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.about-mobile .mobile-wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 67px 12px 20px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #00000033;
+}
+
+.about-mobile .mobile-13 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #00000099;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-mobile .buttom {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 20px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: #1bd1c2;
+  transform: rotate(180deg);
+}
+
+.about-mobile .mobile-14 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  transform: rotate(180deg);
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 14px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about-mobile .dinostickers {
+  position: absolute;
+  top: 372px;
+  left: 28px;
+  width: 325px;
+  height: 481px;
+  aspect-ratio: 0.67;
+  object-fit: cover;
+}
+/* Original CSS should be injected here */
+
+.about-mobile .mobile-wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  padding: 0;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #00000033;
+}
+
+.about-mobile .mobile-13 {
+  position: relative;
+  width: 184px;
+  margin-top: 0;
+  padding: 12px 20px;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: normal;
+  border: none;
+  background: transparent;
+  outline: none;
+}
+
+.about-mobile .mobile-13::placeholder {
+  color: #00000099;
+}
+
+.about-mobile .mobile-13:focus {
+  outline: 2px solid #1bd1c2;
+  outline-offset: -2px;
+}
+
+.about-mobile .buttom {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 20px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: #1bd1c2;
+  transform: rotate(180deg);
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.about-mobile .buttom:hover {
+  background-color: #15b8ab;
+}
+
+.about-mobile .buttom:active {
+  background-color: #129f93;
+}
+
+.about-mobile .buttom:focus-visible {
+  outline: 2px solid #4a90e2;
+  outline-offset: 2px;
+}
+
+.about-mobile .mobile-14 {
+  position: relative;
+  width: fit-content;
+  margin-top: 0;
+  transform: rotate(180deg);
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 14px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  pointer-events: none;
+}
+
+.about-mobile .form {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  flex: 0 0 auto;
+}

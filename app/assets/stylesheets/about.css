@@ -1,185 +1,761 @@
-@import 'globals.css';
-@import 'styleguide.css';
-@import 'desktop-1440-all-breakpoints.css';
-@import 'mobile-390u46.css';
-
-/* ===== БАЗОВАЯ СЕТКА ===== */
 .about-desktop {
   display: block;
 }
+
 .about-mobile {
   display: none;
 }
+
 @media (max-width: 768px) {
   .about-desktop {
-    display: none;
+    display: none !important;
   }
+
   .about-mobile {
-    display: block;
+    display: block !important;
   }
 }
 
-.about-page {
-  width: 100%;
-  overflow-x: hidden;
+.about {
   background-color: #f4f4f4;
-}
-.screen {
-  max-width: 1440px;
-  margin: 0 auto;
-}
-@media (max-width: 1439px) {
-  .screen.desktop-1440-all-breakpoints {
-    display: none;
-  }
-}
-@media (min-width: 1440px) {
-  .screen.mobile-390u46 {
-    display: none;
-  }
-}
-
-/* ===== ВТОРОЙ ЭКРАН ===== */
-.second-screen {
-  position: relative;
+  overflow: hidden;
+  border: 0px none;
   width: 100%;
-  max-width: 1440px;
-  margin: 0 auto;
-  overflow: visible;
-}
-
-/* ====== ФОРМА ПОДПИСКИ ====== */
-.desktop-1440-all-breakpoints {
+  min-width: 1440px;
+  height: 5020px;
   position: relative;
-  overflow: visible;
 }
 
-/* === БЛОК С ФОРМОЙ ПОДПИСКИ (фиксированное положение под «ЗАПУСК!») === */
-.frame-2087325878 {
-  position: relative !important;
-  margin: 120px 0 160px 200px !important; /* отступ сверху/снизу */
-  width: 440px !important;
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: flex-start !important;
-  gap: 18px !important;
-  z-index: 10 !important;
+.about .first-screen {
+  display: flex;
+  flex-direction: column;
+  width: 1402px;
+  align-items: flex-start;
+  gap: 25px;
+  position: absolute;
+  top: 28px;
+  left: 25px;
 }
 
-/* Текст над формой */
-.frame-2087325878 p {
-  font-family: 'SF Pro Display', sans-serif;
+.about .group {
+  position: relative;
+  width: 1406px;
+  height: 560px;
+  margin-right: -4px;
+}
+
+.about .desktop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1001px;
+  font-family: 'SF Pro Display-Bold', Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 240px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.about .h-desktop {
+  position: absolute;
+  top: calc(50% - 52px);
+  left: 648px;
+  width: 754px;
+  font-family: 'SF Pro Display-Bold', Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 240px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about .blewit {
+  position: relative;
+  width: 160px;
+  height: 74px;
+}
+
+.about .vector {
+  position: absolute;
+  top: -3px;
+  left: -1px;
+  width: 160px;
+  height: 80px;
+}
+
+.about .text-wrapper {
+  position: absolute;
+  top: 19px;
+  left: 9px;
+  width: 109px;
+  font-family: 'SF Pro Display-Medium', Helvetica;
+  font-weight: 500;
+  letter-spacing: -0.33px;
+  line-height: 45px;
+  white-space: nowrap;
+  color: #000000;
+  font-size: 30px;
+}
+
+.about .div {
+  position: absolute;
+  top: 57px;
+  left: 1184px;
+  width: 206px;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  text-align: right;
+  letter-spacing: 0;
+  line-height: normal;
+  color: #000000;
+  font-size: 30px;
+}
+
+.about .desktop-2 {
+  position: absolute;
+  top: 391px;
+  left: 0;
+  width: 226px;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: normal;
+  color: #000000;
+  font-size: 30px;
+}
+
+.about .third-screen {
+  position: absolute;
+  top: calc(50% - 882px);
+  left: -20px;
+  width: 1458px;
+  height: 770px;
+}
+
+.about .MEDIA {
+  position: absolute;
+  top: calc(50% - 227px);
+  left: 45px;
+  width: 1390px;
+  height: 612px;
+}
+
+.about .group-2 {
+  position: absolute;
+  top: 0;
+  left: 220px;
+  width: 764px;
+  height: 416px;
+}
+
+.about .img {
+  position: absolute;
+  top: 54px;
+  left: -3px;
+  width: 710px;
+  height: 308px;
+}
+
+.about .vector-2 {
+  position: absolute;
+  top: 54px;
+  left: 702px;
+  width: 5px;
+  height: 308px;
+}
+
+.about .vector-3 {
+  position: absolute;
+  top: 54px;
+  left: 351px;
+  width: 357px;
+  height: 308px;
+}
+
+.about .frame {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 20px;
+  position: absolute;
+  top: 371px;
+  left: 221px;
+}
+
+.about .text-media {
+  display: flex;
+  flex-direction: column;
+  width: 333px;
+  align-items: flex-start;
+  gap: 5px;
+  position: relative;
+}
+
+.about .desktop-3 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: 'SF Pro Display-Bold', Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 30px;
+  letter-spacing: 0;
+  line-height: 45px;
+}
+
+.about .p {
+  position: relative;
+  align-self: stretch;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
   font-size: 20px;
-  color: #000;
-  line-height: 1.5;
-  margin-bottom: 8px;
+  letter-spacing: 0;
+  line-height: normal;
 }
 
-/* === Финальное выравнивание поля и кнопки в одну строку === */
-.frame-2087325877 {
-  display: flex !important;
-  flex-direction: row !important;
-  align-items: stretch !important;
-  justify-content: flex-start !important;
-  gap: 10px !important;
-}
-
-/* убираем лишние обертки и блочные эффекты */
-.frame-2087324772 {
-  align-items: center !important;
-  justify-content: flex-start !important;
-  height: 52px !important;
-  background: #fff !important;
-  border: 1px solid #000 !important;
-  padding: 0 18px !important;
-  box-sizing: border-box !important;
-}
-
-.hidden-email-field {
-  width: 260px !important;
-  height: 100% !important;
-  border: none !important;
-  outline: none !important;
-  font-family: 'SF Pro Display', sans-serif !important;
-  font-size: 18px !important;
-  color: #000 !important;
-}
-
-/* кнопка на одной линии с полем */
-.frame-2087324773 {
-  height: 52px !important;
-  background: #61d0c7 !important;
-  padding: 0 32px !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  box-sizing: border-box !important;
-  cursor: pointer !important;
-  transition: background 0.3s !important;
-}
-
-.frame-2087324773:hover {
-  background: #4cbdb3 !important;
-}
-
-/* текст в кнопке */
-.h8-desktop-1 {
-  font-family: 'SF Pro Display', sans-serif !important;
-  font-size: 16px !important;
-  color: #000 !important;
-  text-align: center !important;
-  transform: none !important;
-}
-.desktop-1440-all-breakpoints .frame-2087325877 {
+.about .text-media-2 {
+  width: 332px;
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+}
+
+.about .text-media-3 {
+  width: 331px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+}
+
+.about .bombed-grey {
+  position: absolute;
+  width: 109.75%;
+  height: 15.86%;
+  top: 59.61%;
+  left: 2.27%;
+}
+
+.about .element-screen {
+  position: absolute;
+  top: calc(50% - 59px);
+  left: calc(50% - 701px);
+  width: 1050px;
+  height: 893px;
+}
+
+.about .desktop-4 {
+  position: absolute;
+  top: calc(50% - 446px);
+  left: calc(50% - 525px);
+  font-family: 'SF Pro Display-Bold', Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 338px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.about .vector-4 {
+  position: absolute;
+  top: 323px;
+  left: 3px;
+  width: 5px;
+  height: 154px;
+}
+
+.about .desktop-5 {
+  position: absolute;
+  top: 518px;
+  left: 6px;
+  width: 597px;
+  font-family: 'SF Pro Display-Bold', Helvetica;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: normal;
+  color: #000000;
+  font-size: 30px;
+}
+
+.about .desktop-6 {
+  position: absolute;
+  top: 777px;
+  left: calc(50% - 77px);
+  width: 421px;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about .element-screen-2 {
+  position: absolute;
+  top: 3356px;
+  left: 113px;
+  width: 1126px;
+  height: 1102px;
+}
+
+.about .frame-2 {
+  display: flex;
+  flex-direction: column;
+  width: 421px;
+  align-items: flex-start;
+  position: absolute;
+  top: 61px;
+  left: 0;
+}
+
+.about .desktop-7 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: normal;
+  color: #000000;
+  font-size: 30px;
+}
+
+.about .span {
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 30px;
+  letter-spacing: 0;
+}
+
+.about .text-wrapper-2 {
+  font-family: 'SF Pro Display-Bold', Helvetica;
+  font-weight: 700;
+}
+
+.about .desktop-8 {
+  position: relative;
+  align-self: stretch;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about .frame-3 {
+  display: flex;
+  flex-direction: column;
+  width: 421px;
+  align-items: flex-start;
+  position: absolute;
+  top: 261px;
+  left: 617px;
+}
+
+.about .frame-4 {
+  display: flex;
+  flex-direction: column;
+  width: 421px;
+  align-items: flex-start;
+  position: absolute;
+  top: 462px;
+  left: 88px;
+}
+
+.about .desktop-wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 421px;
+  align-items: flex-start;
+  position: absolute;
+  top: 766px;
+  left: 705px;
+}
+
+.about .desktop-9 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about .curved-line {
+  position: absolute;
+  top: 0;
+  left: 201px;
+  width: 762px;
+  height: 1102px;
+}
+
+.about .vector-5 {
+  position: absolute;
+  top: -3px;
+  left: 172px;
+  width: 361px;
+  height: 1107px;
+}
+
+.about .ellipse {
+  top: 61px;
+  left: 321px;
+  width: 11px;
+  height: 11px;
+  border-radius: 5.5px;
+  position: absolute;
+  background-color: #1bd1c2;
+}
+
+.about .ellipse-2 {
+  top: 261px;
+  left: 391px;
+  width: 11px;
+  height: 11px;
+  border-radius: 5.5px;
+  position: absolute;
+  background-color: #1bd1c2;
+}
+
+.about .ellipse-3 {
+  top: 462px;
+  left: 381px;
+  width: 11px;
+  height: 11px;
+  border-radius: 5.5px;
+  position: absolute;
+  background-color: #1bd1c2;
+}
+
+.about .ellipse-4 {
+  top: 4122px;
+  left: 554px;
+  width: 43px;
+  height: 43px;
+  border-radius: 21.5px;
+  position: absolute;
+  background-color: #1bd1c2;
+}
+
+.about .element-screen-3 {
+  position: absolute;
+  top: 4405px;
+  left: -17px;
+  width: 1473px;
+  height: 679px;
+}
+
+.about .dinostickers {
+  position: absolute;
+  top: 0;
+  left: 908px;
+  width: 453px;
+  height: 615px;
+  aspect-ratio: 0.67;
+  object-fit: cover;
+}
+
+.about .grid {
+  position: absolute;
+  top: 32px;
+  left: calc(50% - 737px);
+  width: 1473px;
+  height: 580px;
+  opacity: 0.22;
+}
+
+.about .vector-6 {
+  position: absolute;
+  top: 0;
+  left: calc(50% - 720px);
+  width: 1440px;
+  height: 1px;
+  object-fit: cover;
+}
+
+.about .vector-7 {
+  position: absolute;
+  top: 577px;
+  left: calc(50% - 720px);
+  width: 1440px;
+  height: 5px;
+  object-fit: cover;
+}
+
+.about .vector-8 {
+  position: absolute;
+  top: 287px;
+  left: calc(50% - 682px);
+  width: 1364px;
+  height: 5px;
+  object-fit: cover;
+}
+
+.about .vector-9 {
+  position: absolute;
+  top: -3px;
+  left: calc(50% - 336px);
+  width: 5px;
+  height: 585px;
+  object-fit: cover;
+}
+
+.about .vector-10 {
+  position: absolute;
+  top: -3px;
+  left: calc(50% + 333px);
+  width: 5px;
+  height: 585px;
+  object-fit: cover;
+}
+
+.about .frame-wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 685px;
+  align-items: flex-start;
+  gap: 10px;
+  position: absolute;
+  top: 99px;
+  left: 216px;
+}
+
+.about .frame-5 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 17px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.about .desktop-10 {
+  position: relative;
+  align-self: stretch;
+  height: 114px;
+  margin-top: -1px;
+  font-family: 'SF Pro Display-Bold', Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 95.3px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.about .desktop-11 {
+  position: relative;
+  width: fit-content;
+  transform: rotate(7.43deg);
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 78.3px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.about .vector-11 {
+  position: absolute;
+  top: 196px;
+  left: 189px;
+  width: 379px;
+  height: 181px;
+}
+
+.about .frame-6 {
+  display: flex;
+  flex-direction: column;
+  width: 372px;
+  align-items: flex-start;
+  gap: 28px;
+  position: absolute;
+  top: 400px;
+  left: 218px;
+}
+
+.about .desktop-12 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about .form {
+  display: inline-flex;
   align-items: center;
-  gap: 12px;
+  gap: 8px;
+  position: relative;
+  flex: 0 0 auto;
 }
 
-.desktop-1440-all-breakpoints .frame-2087324772 {
-  background-color: var(--white);
-  border: 1px solid var(--black);
-  height: 52px;
-  width: 260px;
-  display: flex;
-  align-items: center;
-  justify-content: flex-start;
-  padding: 0 18px;
-}
-
-.desktop-1440-all-breakpoints .frame-2087324773 {
-  background-color: var(--robins-egg-blue);
-  height: 52px;
-  width: 140px;
-  display: flex;
+.about .h-desktop-wrapper {
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  transition: background 0.3s;
-  cursor: pointer;
-}
-
-.desktop-1440-all-breakpoints .frame-2087324773:hover {
-  background-color: #4cbdb3;
-}
-.about-desktop {
-  display: block;
-}
-.about-mobile {
-  display: none;
-}
-
-@media (max-width: 768px) {
-  .about-desktop {
-    display: none;
-  }
-  .about-mobile {
-    display: block;
-  }
-}
-
-.about-desktop,
-.about {
+  gap: 10px;
+  padding: 12px 67px 12px 20px;
   position: relative;
-  overflow: visible !important;
+  flex: 0 0 auto;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #00000033;
+}
+
+.about .desktop-13 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #00000099;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.about .buttom {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 20px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: #1bd1c2;
+  transform: rotate(180deg);
+}
+
+.about .desktop-14 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  transform: rotate(180deg);
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.about .second-screen {
+  position: absolute;
+  top: 747px;
+  left: 25px;
+  width: 1392px;
+  height: 873px;
+}
+
+.about .rectangle {
+  position: absolute;
+  top: 138px;
+  left: 0;
+  width: 684px;
+  height: 735px;
+  object-fit: cover;
+}
+
+.about .desktop-15 {
+  position: absolute;
+  top: 670px;
+  left: 889px;
+  width: 501px;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about .bombed-green {
+  position: absolute;
+  width: 61.85%;
+  height: 49.7%;
+  top: 0;
+  left: 38%;
+}
+/* Original CSS code should be injected here */
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.h-desktop-wrapper input[type='email'] {
+  border: none;
+  background: transparent;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+  width: 100%;
+  outline: none;
+}
+
+.h-desktop-wrapper input[type='email']::placeholder {
+  color: #00000099;
+}
+
+.h-desktop-wrapper input[type='email']:focus {
+  outline: 2px solid #1bd1c2;
+  outline-offset: -2px;
+}
+
+.buttom {
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.buttom:hover {
+  background-color: #15b8ab;
+}
+
+.buttom:active {
+  transform: rotate(180deg) scale(0.98);
+}
+
+.buttom:focus-visible {
+  outline: 2px solid #000000;
+  outline-offset: 2px;
+}
+
+.form {
+  width: 100%;
+}
+
+.desktop-13 {
+  display: block;
+  width: 100%;
 }

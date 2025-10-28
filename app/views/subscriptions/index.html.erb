@@ -1,0 +1,21 @@
+<div class="admin-panel-light">
+  <h1>Подписчики</h1>
+
+  <table class="posts-table-light">
+    <thead>
+      <tr>
+        <th>Email</th>
+        <th>Дата подписки</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% @subscriptions.each do |s| %>
+        <tr>
+          <td><%= s.email %></td>
+          <td><%= s.created_at.strftime("%d.%m.%Y %H:%M") %></td>
+        </tr>
+      <% end %>
+    </tbody>
+  </table>
+</div>
+

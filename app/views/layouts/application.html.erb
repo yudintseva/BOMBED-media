@@ -5,21 +5,13 @@
   <%= csp_meta_tag %>
 
   <!-- ===== Стили ===== -->
-<% if controller_name == "pages" && action_name == "about" %>
-  <%= stylesheet_link_tag "about/globals", "data-turbo-track": "reload" %>
-  <%= stylesheet_link_tag "about/styleguide", "data-turbo-track": "reload" %>
-  <%= stylesheet_link_tag "about/desktop-1440-all-breakpoints", "data-turbo-track": "reload" %>
-  <%= stylesheet_link_tag "about", "data-turbo-track": "reload" %>
-<% end %>
+    <%# Includes all stylesheet files in app/assets/stylesheets %>
+  <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
 
-
-
-  <!-- Основные стили приложения (всегда в конце, чтобы футер не ломался) -->
-  <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
-
-  <!-- JS -->
+  <!-- ===== JS ===== -->
   <%= javascript_importmap_tags %>
 </head>
+
 
 <body class="<%= "#{controller_name}-#{action_name}" %>">
   <nav class="main-nav">
@@ -39,16 +31,42 @@
         <li><%= link_to "личный кабинет", "#" %></li>
       </ul>
     </div>
+    <!-- === БУРГЕР ДЛЯ МОБИЛЬНОЙ ВЕРСИИ === -->
+<button class="burger-button" id="burger-button" aria-label="Меню">
+  <%= image_tag "burger.svg", class: "burger-icon", alt: "" %>
+</button>
+
+<!-- === ВЫЕЗЖАЮЩЕЕ МЕНЮ === -->
+<nav class="mobile-menu" id="mobile-menu">
+  <ul>
+     <li><%= link_to "главная", root_path, data: { turbo: false } %></li>
+    <li><%= link_to "о проекте", about_path, data: { turbo: false } %></li>
+    <li><%= link_to "категории", categories_path, data: { turbo: false } %></li>
+    <li><%= link_to "все посты", posts_path, data: { turbo: false } %></li>
+  </ul>
+</nav>
+
   </nav>
 
+<% if notice %>
+  <div class="flash flash-notice"><%= notice %></div>
+<% end %>
+
+<% if alert %>
+  <div class="flash flash-alert"><%= alert %></div>
+<% end %>
+
+
   <!-- ===== Контент ===== -->
-  <% if controller_name == "pages" && action_name == "about" %>
+<% if controller_name == "pages" && (action_name == "about" || action_name == "splash") %>
+  <%= yield %>
+<% else %>
+  <main>
     <%= yield %>
-  <% else %>
-    <main>
-      <%= yield %>
-    </main>
-  <% end %>
+  </main>
+<% end %>
+
+
 
   <!-- ===== Flash Notice (всплывающее “Спасибо!”) ===== -->
   <% if notice.present? %>
@@ -85,7 +103,7 @@
           <a href="https://vk.com" target="_blank" rel="noreferrer">
             <%= image_tag "vk.svg", alt: "VK" %>
           </a>
-          <a href="https://t.me" target="_blank" rel="noreferrer">
+          <a href="https://t.me/bombed_media" target="_blank" rel="noreferrer">
             <%= image_tag "telegram.svg", alt: "Telegram" %>
           </a>
         </div>
@@ -93,4 +111,23 @@
       </div>
     </div>
   </footer>
+
+
+  <script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const burger = document.getElementById("burger-button");
+    const menu = document.getElementById("mobile-menu");
+
+    if (burger && menu) {
+      burger.addEventListener("click", () => {
+        menu.classList.toggle("open");
+      });
+
+      menu.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => menu.classList.remove("open"));
+      });
+    }
+  });
+</script>
+
 </body>

@@ -1,0 +1,556 @@
+.splash-mobile {
+  background-color: #f4f4f4;
+  overflow: hidden;
+  width: 100%;
+  min-width: 375px;
+  min-height: 1400px;
+  display: flex;
+  flex-direction: column;
+  gap: 54px;
+  left: -25px;
+}
+
+.splash-mobile .first-screen {
+  width: 379px;
+  height: 1001px;
+  position: relative;
+  margin-top: 57px;
+}
+
+.splash-mobile .mobile {
+  position: absolute;
+  top: 261px;
+  left: 25px;
+  width: 323px;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 21px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.splash-mobile .h-mobile {
+  position: absolute;
+  top: 327px;
+  left: 26px;
+  width: 323px;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 21px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.splash-mobile .buttom {
+  display: flex;
+  width: 155px;
+  gap: 9.87px;
+  padding: 11.85px 19.75px;
+  position: absolute;
+  top: 509px;
+  left: 110px;
+  align-items: center;
+  justify-content: center;
+  background-color: #1bd1c2;
+  transform: rotate(180deg);
+}
+
+.splash-mobile .text-wrapper {
+  position: relative;
+  width: fit-content;
+  margin-top: -0.99px;
+  margin-left: -1.25px;
+  margin-right: -1.25px;
+  transform: rotate(180deg);
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 15.8px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.splash-mobile .grid-mob {
+  position: absolute;
+  top: -3px;
+  left: 0;
+  width: 375px;
+  height: 585px;
+}
+
+.splash-mobile .group {
+  position: absolute;
+  top: 17px;
+  left: 25px;
+  width: 327px;
+  height: 186px;
+}
+
+.splash-mobile .LOGO {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 325px;
+  height: 148px;
+}
+
+.splash-mobile .div {
+  position: absolute;
+  top: 94px;
+  left: 1px;
+  width: 274px;
+  font-family: 'SF Pro Display-Black', Helvetica;
+  font-weight: 900;
+  color: #000000;
+  font-size: 74.8px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.splash-mobile .dinoprinter {
+  position: absolute;
+  top: 626px;
+  left: calc(50% - 126px);
+  width: 250px;
+  height: 375px;
+  aspect-ratio: 0.67;
+  object-fit: cover;
+}
+
+.splash-mobile .second-screen {
+  margin-left: 22px;
+  width: 375px;
+  height: 292px;
+  position: absolute;
+}
+
+.splash-mobile .frame {
+  display: flex;
+  flex-direction: column;
+  width: 340px;
+  align-items: flex-start;
+  position: absolute;
+  top: 0;
+}
+
+.splash-mobile .mobile-2 {
+  position: relative;
+  align-self: stretch;
+  font-family: 'SF Pro Display-Bold', Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 46px;
+  letter-spacing: 0;
+  line-height: normal;
+  width: 375px;
+}
+
+.splash-mobile .desktop {
+  position: relative;
+  width: fit-content;
+  transform: rotate(6.67deg);
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 48.1px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.splash-mobile .vector-mobile {
+  position: absolute;
+  top: 59px;
+  left: 1px;
+  width: 212px;
+  height: 79px;
+}
+
+.splash-mobile .frame-2 {
+  display: flex;
+  flex-direction: column;
+  width: 325px;
+  align-items: flex-start;
+  gap: 13px;
+  position: absolute;
+  top: 200px;
+  left: 3px;
+}
+
+.splash-mobile .p {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.splash-mobile .form {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.splash-mobile .mobile-wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 67px 12px 20px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #00000033;
+}
+
+.splash-mobile .mobile-3 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #00000099;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.splash-mobile .h-mobile-wrapper {
+  display: inline-flex;
+  gap: 10px;
+  padding: 12px 20px;
+  position: relative;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  background-color: #1bd1c2;
+  transform: rotate(180deg);
+}
+
+.splash-mobile .mobile-4 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  transform: rotate(180deg);
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 14px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+/* Inject original CSS from globals.css here */
+
+.splash-mobile {
+  background-color: #f4f4f4;
+  overflow: hidden;
+  width: 100%;
+  min-width: 375px;
+  min-height: 1525px;
+  display: flex;
+  flex-direction: column;
+  gap: 54px;
+}
+
+.splash-mobile .first-screen {
+  width: 379px;
+  height: 1001px;
+  position: relative;
+  margin-top: 57px;
+}
+
+.splash-mobile .mobile {
+  position: absolute;
+  top: 261px;
+  left: 26px;
+  width: 323px;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 21px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.splash-mobile .h-mobile {
+  position: absolute;
+  top: 327px;
+  left: 26px;
+  width: 323px;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 21px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.splash-mobile .buttom {
+  display: flex;
+  width: 155px;
+  gap: 9.87px;
+  padding: 11.85px 19.75px;
+  position: absolute;
+  top: 509px;
+  left: 110px;
+  align-items: center;
+  justify-content: center;
+  background-color: #1bd1c2;
+  transform: rotate(180deg);
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.splash-mobile .buttom:hover {
+  background-color: #15b8ab;
+}
+
+.splash-mobile .buttom:focus {
+  outline: 2px solid #000000;
+  outline-offset: 2px;
+}
+
+.splash-mobile .text-wrapper {
+  position: relative;
+  width: fit-content;
+  margin-top: -0.99px;
+  margin-left: -1.25px;
+  margin-right: -1.25px;
+  transform: rotate(180deg);
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 15.8px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.splash-mobile .grid-mob {
+  position: absolute;
+  top: -3px;
+  left: 0;
+  width: 375px;
+  height: 585px;
+}
+
+.splash-mobile .group {
+  position: absolute;
+  top: 17px;
+  left: 25px;
+  width: 327px;
+  height: 186px;
+}
+
+.splash-mobile .LOGO {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 325px;
+  height: 148px;
+}
+
+.splash-mobile .div {
+  position: absolute;
+  top: 94px;
+  left: 1px;
+  width: 274px;
+  font-family: 'SF Pro Display-Black', Helvetica;
+  font-weight: 900;
+  color: #000000;
+  font-size: 74.8px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.splash-mobile .dinoprinter {
+  position: absolute;
+  top: 626px;
+  left: calc(50% - 126px);
+  width: 250px;
+  height: 375px;
+  aspect-ratio: 0.67;
+  object-fit: cover;
+}
+
+.splash-mobile .second-screen {
+  margin-left: 22px;
+  width: 328px;
+  height: 292px;
+  position: relative;
+}
+
+.splash-mobile .frame {
+  display: flex;
+  flex-direction: column;
+  width: 323px;
+  align-items: flex-start;
+  position: absolute;
+  top: 0;
+  left: 3px;
+}
+
+.splash-mobile .mobile-2 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: 'SF Pro Display-Bold', Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 46px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.splash-mobile .desktop {
+  position: relative;
+  width: fit-content;
+  transform: rotate(6.67deg);
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 48.1px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.splash-mobile .vector-mobile {
+  position: absolute;
+  top: 59px;
+  left: 1px;
+  width: 212px;
+  height: 79px;
+}
+
+.splash-mobile .frame-2 {
+  display: flex;
+  flex-direction: column;
+  width: 325px;
+  align-items: flex-start;
+  gap: 13px;
+  position: absolute;
+  top: 200px;
+  left: 3px;
+}
+
+.splash-mobile .p {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.splash-mobile .form {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.splash-mobile .mobile-wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 30px 12px 20px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #00000033;
+}
+
+.splash-mobile .mobile-3 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #00000099;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: normal;
+  border: none;
+  background: transparent;
+  outline: none;
+  padding: 0;
+}
+
+.splash-mobile .mobile-3::placeholder {
+  color: #00000099;
+}
+
+.splash-mobile .mobile-3:focus {
+  color: #000000;
+}
+
+.splash-mobile .h-mobile-wrapper {
+  display: inline-flex;
+  gap: 10px;
+  padding: 12px 20px;
+  position: relative;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  background-color: #1bd1c2;
+  transform: rotate(180deg);
+  border: none;
+}
+
+.splash-mobile .mobile-4 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  transform: rotate(180deg);
+  font-family: 'SF Pro Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 14px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+}
+
+.splash-mobile .mobile-4:hover {
+  opacity: 0.9;
+}
+
+.splash-mobile .mobile-4:focus {
+  outline: 2px solid #000000;
+  outline-offset: 2px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

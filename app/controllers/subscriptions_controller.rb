@@ -1,7 +1,23 @@
 class SubscriptionsController < ApplicationController
-  def create
-    email = params[:email]
-    Rails.logger.info "📝 Новый подписчик: #{email}"
-    redirect_to about_path, notice: "Спасибо! Мы свяжемся с вами при запуске."
+  def index
+    @subscriptions = Subscription.all.order(created_at: :desc)
+  end
+
+ def create
+  @subscription = Subscription.new(subscription_params)
+
+  if @subscription.save
+    redirect_to request.referer || root_path, notice: "Вы успешно подписались! 🎉"
+  elsif Subscription.exists?(email: @subscription.email)
+    redirect_to request.referer || root_path, notice: "Вы уже подписаны 😊"
+  else
+    redirect_to request.referer || root_path, alert: "Введите корректный e-mail."
+  end
+end
+
+  private
+
+  def subscription_params
+    params.require(:subscription).permit(:email)
   end
 end

@@ -1,0 +1,65 @@
+
+
+<main class="splash" data-model-id="1021:2">
+  <!-- Первый экран -->
+  <section class="element-screen" aria-labelledby="launch-heading">
+    <%= image_tag "vector-1.svg", class: "vector", alt: "", role: "presentation" %>
+    <%= image_tag "dino-painter.png", class: "dino-painter", alt: "Динозавр-художник с палитрой и мольбертом" %>
+
+    <div class="group">
+      <h2 class="text-wrapper" id="launch-heading">НЕ ПРОПУСТИ</h2>
+      <p class="div">ЗАПУСК!</p>
+      <%= image_tag "vector-269.svg", class: "img", alt: "", role: "presentation" %>
+    </div>
+
+  <div class="frame">
+  <p class="desktop">
+    Оставь нам свою почту, и мы сообщим о запуске сервиса.
+  </p>
+
+  <form class="frame-2" action="/subscriptions" method="post" novalidate>
+    <%= csrf_meta_tags %>
+
+    <div class="desktop-wrapper">
+      <label for="email-input" class="visually-hidden">Введите ваш e-mail</label>
+      <input
+        type="email"
+        id="email-input"
+        name="subscription[email]"
+        class="h-desktop"
+        placeholder="Введите ваш e-mail"
+        required
+        aria-required="true"
+        autocomplete="email"
+      />
+    </div>
+
+    <div class="h-desktop-wrapper">
+      <button type="submit" class="desktop-2">Отправить</button>
+    </div>
+  </form>
+</div>
+
+  </section>
+
+  <!-- Второй экран -->
+  <section class="element-screen-2" aria-labelledby="media-heading">
+    <%= image_tag "vector-1.svg", class: "vector-2", alt: "", role: "presentation" %>
+    <%= image_tag "dinoprinter.png", class: "dinoprinter", alt: "Динозавр за принтером" %>
+
+    <h1 class="media" id="media-heading">MEDIA</h1>
+    <%= image_tag "logo.svg", class: "LOGO", alt: "Bombed Media логотип" %>
+
+    <p class="p">
+      Медиа о провалах и тех, кто не боится пробовать снова.<br />
+      Здесь пока ничего нет... Эта страница – часть концепции.<br />
+      Скоро тут появятся много интересного.
+    </p>
+
+    <div class="buttom">
+      <%= link_to "Присоедениться", "#launch-heading", class: "desktop-3" %>
+    </div>
+  </section>
+</main>
+
+

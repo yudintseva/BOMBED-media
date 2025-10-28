@@ -1,0 +1,13 @@
+:root {
+  --font-family: 'Inter', Helvetica;
+  --font-weight: 300;
+  --font-size: 24px;
+  --letter-spacing: 0px;
+  --line-height: normal;
+  --font-style: normal;
+}
+
+body,
+footer {
+  font-family: 'SF Pro Display', sans-serif;
+}

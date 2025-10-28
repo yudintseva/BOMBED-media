@@ -1,0 +1,64 @@
+<main class="splash-mobile" data-model-id="1295:436">
+  <!-- Первая секция -->
+  <section class="first-screen">
+    <header class="group">
+      <%= image_tag "logo.svg", alt: "Bombed Media Logo", class: "LOGO" %>
+      <h1 class="div">MEDIA</h1>
+    </header>
+
+    <%= image_tag "grid-mob.svg", alt: "", aria: { hidden: true }, class: "grid-mob" %>
+
+    <p class="mobile">Медиа о провалах и тех,<br /> кто не боится пробовать снова.</p>
+    <p class="h-mobile">
+      Здесь пока ничего нет…<br />
+      Эта страница – часть концепции. Скоро тут появятся много интересного.
+    </p>
+
+    <button class="buttom" type="button" aria-label="Присоединиться к сервису">
+      <span class="text-wrapper">Присоединиться</span>
+    </button>
+
+    <%= image_tag "dinoprinter.png", alt: "Динозавр с принтером", class: "dinoprinter" %>
+  </section>
+
+  <!-- Вторая секция -->
+  <section class="second-screen">
+    <div class="frame">
+      <h2 class="mobile-2">НЕ ПРОПУСТИ</h2>
+      <div class="desktop" aria-label="Запуск">ЗАПУСК!</div>
+    </div>
+
+    <%= image_tag "vector-269-mobile.svg", alt: "vector-mobile", class: "vector-mobile" %>
+
+    <div class="frame-2">
+      <p class="p">Оставь нам свою почту, и мы сообщим <br /> о запуске сервиса.</p>
+
+      <form
+        class="form"
+        action="/subscriptions"
+        method="post"
+        novalidate
+        data-turbo="false"
+        aria-label="Форма подписки на новости">
+        <input type="hidden" name="authenticity_token" value="<%= form_authenticity_token %>">
+
+        <div class="mobile-wrapper">
+          <label for="email-input" class="visually-hidden">Введите ваш e-mail</label>
+          <input
+            type="email"
+            id="email-input"
+            name="subscription[email]"
+            class="mobile-3"
+            placeholder="Введите ваш e-mail"
+            required
+            aria-required="true"
+            autocomplete="email" />
+        </div>
+
+        <div class="h-mobile-wrapper">
+          <button type="submit" class="mobile-4">Отправить</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
